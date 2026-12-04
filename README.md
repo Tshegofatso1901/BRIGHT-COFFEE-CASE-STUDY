@@ -154,6 +154,6 @@ By analysing revenue, product performance and sales trends across different time
 **Project:** Bright Coffee Shop Sales Analysis  
 **Case Study:** Case Study 2  
 **Organisation:** BrightLearn  
-**Role:** Junior Data Analyst  
+**Role:** Data Analyst  
 **Year:** 2026
 
